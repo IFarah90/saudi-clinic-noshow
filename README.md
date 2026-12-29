@@ -4,6 +4,8 @@
 
 A bilingual Streamlit dashboard that ranks clinic appointments by no-show risk, so staff know whom to remind first.
 
+**[جرّب التطبيق | Open the live demo](https://mawid-clinic.streamlit.app/)**
+
 > **نموذج تجريبي ببيانات غير حقيقية، ولا يمثل إحصاءات فعلية عن السعودية.**
 > **Demo with synthetic data. It does not represent real statistics about Saudi Arabia.**
 
