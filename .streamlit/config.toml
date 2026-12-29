@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#2F5DA8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F4F9"
+textColor = "#1B2B4B"
+font = "'Readex Pro':https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300..700&display=swap, sans-serif"
+baseRadius = "small"
+headingFontSizes = ["3rem", "1.5rem", "1.25rem"]
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
