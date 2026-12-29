@@ -202,7 +202,12 @@ def calendar_chart(df):
                 "weekday:N",
                 sort=[tr(d) for d in WEEKDAYS],
                 title=None,
-                axis=alt.Axis(orient=SIDE, ticks=False, domain=False, labelOverlap=False),
+                axis=alt.Axis(
+                    orient=SIDE, ticks=False, domain=False, labelOverlap=False,
+                    # Fixed room for day names, which were cut off when the chart
+                    # was measured before the web font had loaded.
+                    minExtent=76,
+                ),
                 scale=alt.Scale(paddingInner=0.12),
             ),
             color=alt.Color(
